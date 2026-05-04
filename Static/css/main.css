@@ -1,0 +1,228 @@
+.caracteristicas {
+    min-height: 100dvh;
+    padding: 100px 10%;
+    background: var(--bg-dark);
+    text-align: center;
+}
+
+.container h2 span{
+    color: var( --accent-color);
+}
+.subtitle {
+    color: var(--text-muted);
+    margin-top: 10px;
+    margin-bottom: 50px;
+}
+
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+/* Card */
+.feature-card {
+    background: rgba(255,255,255,0.02);
+    border: 1px solid var(--border-color);
+    padding: 30px;
+    border-radius: 12px;
+
+    transition: all 0.3s ease;
+}
+
+/* Hover elegante */
+.feature-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--primary-color);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* Icono */
+.feature-card .icon {
+    width: 50px;
+    height: 50px;
+    margin: 0 auto 15px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 10px;
+    background: rgba(183, 26, 55, 0.1);
+    color: var(--text-main);
+}
+
+/* SVG */
+.feature-card svg {
+    width: 24px;
+    height: 24px;
+    
+}
+
+/* Texto */
+.feature-card h3 {
+    margin: 15px 0 10px;
+}
+
+.feature-card p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+/* Opcional */
+#plataformas .feature-card:nth-child(1) .icon { color: #FF0000; } /* YouTube */
+#plataformas  .feature-card:nth-child(2) .icon { color: #1877F2; } /* Facebook */
+#plataformas  .feature-card:nth-child(3) .icon { color: #E1306C; } /* Instagram */
+#plataformas  .feature-card:nth-child(4) .icon { color: #ffffff; } /* TikTok */
+#plataformas  .feature-card:nth-child(5) .icon { color: #BD081C; } /* Pinterest */
+
+.funcionamiento {
+    padding: 100px 10%;
+    background: var(--bg-darker);
+    text-align: center;
+    min-height: 100vh;
+}
+
+.func-grid {
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.func-card {
+    background: rgba(255,255,255,0.02);
+    border: 1px solid var(--border-color);
+    padding: 25px;
+    border-radius: 10px;
+
+    transition: 0.3s;
+}
+
+.func-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--primary-color);
+}
+
+/* Número */
+.step {
+    width: 40px;
+    height: 40px;
+    margin: 0 auto 15px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: var(--primary-color);
+    color: white;
+    border-radius: 50%;
+    font-weight: bold;
+}
+
+
+.tech-stack {
+    margin-top: 60px;
+}
+
+.tech-list {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 20px 0;
+}
+
+.tech {
+    padding: 8px 15px;
+    border-radius: 20px;
+    border: 1px solid var(--border-color);
+
+    color: var(--text-main);
+    font-size: 0.9rem;
+    text-decoration: none;
+
+    transition: all 0.25s ease;
+}
+
+
+.tech:hover {
+    border-color: var(--primary-color);
+    
+    background: rgba(183, 26, 55, 0.1);
+}
+
+
+.tech:active {
+    transform: scale(0.95);
+}
+
+
+.compatibilidad {
+    padding: 80px 10%;
+    text-align: center;
+    background: var(--bg-dark);
+}
+
+.compat-box {
+    margin-top: 40px;
+    padding: 30px;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    background: rgba(255,255,255,0.02);
+}
+
+.compat-icon {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: var(--text-main);
+    background: rgba(183, 26, 55, 0.1);
+    border-radius: 12px;
+}
+
+.future {
+    margin-top: 15px;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+.agradecimientos {
+    padding: 80px 10%;
+    text-align: center;
+  background: var(--bg-dark);
+}
+
+.credits {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.credit {
+    padding: 10px 18px;
+    border-radius: 20px;
+    border: 1px solid var(--border-color);
+    text-decoration: none;
+    color: var(--text-main);
+    transition: 0.25s;
+}
+
+.credit:hover {
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+    background: rgba(183, 26, 55, 0.1);
+}
+
+.thanks-text {
+    margin-top: 20px;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
